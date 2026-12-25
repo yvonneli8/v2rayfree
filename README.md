@@ -1,4 +1,4 @@
-# 最新公益免费节点订阅地址每日更新  更新时间 2026-12-25 13:14:49  
+# 最新公益免费节点订阅地址每日更新  更新时间 2026-12-25 23:35:49  
 ## 免费节点及订阅地址：
 
 > 优质节点每天实时测速更新，6小时更新一次
@@ -36,7 +36,7 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 
   ![](https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub.png)
 
-## 高速机场推荐:【 ORYMI 】
+## 高速机场推荐:【 HI快VPN】
 
 免费套餐
 
@@ -48,13 +48,13 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 - 解锁流媒体及ChatGPT等AI
 - 免费观看netflix、disney+、primevideo、hbomax 
 
-网站注册地址：【 [ORYMI（点击注册）](https://www.orymi.net/#/register?code=rDsEp8Hf)】  九折优惠码：LxwSsaay
+网站注册地址：【 [HI快VPN（点击注册）](https://getsapp.net/h2nWKd)】  
 
 注：跳转链接可能会 **被墙** ，如多次打开失败，请先使用下面不稳定免费订阅后，再尝试点击链接
 
-## 高速机场推荐2：【星辰加速】
+## 高速机场推荐2：【喵子科学站】
 
-轻量型 9元/月
+轻量型 15元/月
 
 - 流量：150 GB
 - 速度限制：∞ Gbps
@@ -64,7 +64,7 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 - 解锁流媒体及ChatGPT等AI
 - 免账号观看disney+
 
-网站地址：【[星辰加速（点击注册）](https://www.starlinkboost.com/#/register?code=9kfk8enH)】 九折优惠码：3UJuVnqS
+网站地址：【[喵子科学站（点击注册）](https://www.mzkxz-invite.us/auth/register?code=B4w3)】 九五折优惠码：welcome95
 
 注：跳转链接可能会 **被墙** ，如多次打开失败，请先使用下面不稳定免费订阅后，再尝试点击链接
 
