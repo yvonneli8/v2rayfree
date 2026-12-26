@@ -1,33 +1,68 @@
-# 最新公益免费节点订阅地址每日更新  更新时间 2026-12-25 23:35:49  
-## 免费节点及订阅地址：
+# 关注我，不迷路！
+
+欢迎订阅我的YouTube频道（独夫科技）：[点击订阅](https://www.youtube.com/@RoCrypter)
+(第一时间优先在youtube频道发布）
+
+免费节点群： https://t.me/v8v2ray 
+
+软件破解频道： https://t.me/x8v2ray 
+
+免费VPN： [https://xn--yfr044l4qfzsf.com](https://www.112112789.xyz/?code=njl7CiSO)
+
+====================================================
+
+## 便宜机场推荐（速度快价格便宜）
+
+**【飞鸟云机场/1元月】** *无需优惠码* [点击注册](https://www.112112789.xyz/?code=njl7CiSO)
+
+**【海外ID帐号购买】** [点击注册](https://maitg.com/?invite=7571)
+
+====================================================
+
+## 公益免费节点及订阅地址：更新时间 2026-12-25 23:35:49  
 
 > 优质节点每天实时测速更新，6小时更新一次
 
+PS:如果不能正常更新，请在外网状态下更新-(安卓版Clash请使用Clash Meta)
+
+🟢免费订阅收集于网络，长期更新，新手请看教程
+
+## TG代理分享（长期可用）
+
+**失效请加频道：** https://t.me/x8v2ray
+
+使用方法：复制到电报，点发送，再点开
+
++ tg://proxy?server=34.87.5.76&port=12345&secret=ee2b7d343c0e8e05b4f742b1aa5d8318047777772e6d6963726f736f66742e636f6d
++ tg://proxy?server=34.87.5.76&port=12346&secret=ee2b7d343c0e8e05b4f742b1aa5d8318047777772e6d6963726f736f66742e636f6d
++ tg://proxy?server=34.87.5.76&port=12347&secret=ee2b7d343c0e8e05b4f742b1aa5d8318047777772e6d6963726f736f66742e636f6d
++ tg://proxy?server=82.27.116.188&port=20007&secret=ee4378e4366ab0f75e67eac75905edef587777772e6d6963726f736f66742e636f6d
++ tg://proxy?server=82.27.116.189&port=20008&secret=eef46454375b529b922dbf13fea69aec0b7777772e6d6963726f736f66742e636f6d
+
+====================================================
+
 ### 免费节点列表：(这里最多只显示20个节点，其他免费节点请扫描永久订阅地址)
 
-```  
-vless://81f4e114-5a60-41b5-9038-8d742380c84f@172.105.197.24:443?type=ws&security=reality&sni=itunes.apple.com&path=%2Fws&host=itunes.apple.com&pbk=EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms&sid=772bef67&fp=chrome&allowInsecure=1#JP%20VLESS-01%20%7C%20free-nodes
-vless://b4ec7f6b-b41e-4018-9f76-19204e138db9@139.162.91.182:443?type=ws&security=reality&sni=itunes.apple.com&path=%2Fws&host=itunes.apple.com&pbk=k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU&sid=db1a5f5e&fp=chrome&allowInsecure=1#JP%20VLESS-02%20%7C%20free-nodes
-vless://cced2d3b-9840-4579-a6b3-5de365f3bf50@spacex.com:443?type=ws&security=tls&sni=wallweb6.pages.dev&path=%2F&host=wallweb6.pages.dev&fp=chrome#HK%20VLESS-03%20%7C%20free-nodes
-vless://fda89998-7e9a-4494-857a-cd0d00661b58@194.147.173.117:443?type=ws&security=tls&sni=uk1.connectsuite.org&path=%2Fcdn-cgi%2Fws&host=uk1.connectsuite.org&fp=chrome#GB%20VLESS-04%20%7C%20free-nodes
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@45.43.206.79:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#US%20VLESS-05%20%7C%20free-nodes
-vless://0c537c79-8bf2-450b-a713-6cbe938df91c@108.181.14.35:443?security=reality&type=tcp&sni=www.cloudflare.com&fp=chrome&sid=f31e089fd01a4285&pbk=grv-cXqC1lkiff7RHIdylDZXBFowubLzG7i9CndZjgg&encryption=none#US%20VLESS-06%20%7C%20free-nodes
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@188.208.49.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#US%20VLESS-07%20%7C%20free-nodes
-vless://1fc77a9a-def5-4dd1-8700-d588f630190a@140.174.60.5:443?security=reality&type=tcp&sni=www.cloudflare.com&fp=chrome&sid=203a26ad1f416a64&pbk=yDDYTYtkbUzQX8ednwVfTzTr82b4ZyAumHxXO9rHRRI&encryption=none#US%20VLESS-08%20%7C%20free-nodes
-vless://54a84681-99f5-4cff-b42a-832746b0877d@time.is:443?security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&sni=xx.jimobenpao.com&fp=chrome#JP%20VLESS-09%20%7C%20free-nodes
-vless://67289a8d-0af5-40cb-84ba-8574bf65650e@de-tube-02.wl-hub.stre4m.net:443?security=reality&type=tcp&sni=mother-earth.fyi&fp=chrome&flow=xtls-rprx-vision&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&encryption=none#DE%20VLESS-10%20%7C%20free-nodes
-vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@84.32.215.27:443?security=reality&type=tcp&sni=lt.bvps.cloud&fp=firefox&flow=xtls-rprx-vision&sid=8cb4b6e9719e&pbk=U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ#GB%20VLESS-11%20%7C%20free-nodes
-ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@3.127.220.86:443#DE%20SS-12%20%7C%20free-nodes
-vless://64f1b1f0-6544-41c0-9ebf-c57997383b63@119.59.98.52:443?security=reality&type=tcp&sni=www.cloudflare.com&fp=chrome&sid=a6d88500078b6e0e&pbk=bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A&encryption=none#GB%20VLESS-13%20%7C%20free-nodes
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@216.106.176.112:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#US%20VLESS-14%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.45:19999?#DE%20SS-15%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.36:19999?#DE%20SS-16%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.90:19999?#DE%20SS-17%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.27:19999?#DE%20SS-18%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999?#DE%20SS-19%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.54:19999?#DE%20SS-20%20%7C%20free-nodes
 ```
-
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@c3c488t.de27.hopnode.icu:443?type=tcp&security=reality&sni=c3c488t.de27.hopnode.icu&pbk=Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg&sid=755b0495328ac861&fp=chrome&allowInsecure=1#DE%20VLESS-01%20%7C%20free-nodes
+vless://5d01aab9-4daf-4d0b-b4b7-467774895419@164.138.2.35:8443?security=reality&type=tcp&sni=apple.com&fp=edge&flow=xtls-rprx-vision&sid=6ba85179e30d4fc2&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc#GB%20VLESS-02%20%7C%20free-nodes
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.61:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#GB%20VLESS-03%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.45:19999?#DE%20SS-04%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.36:19999?#DE%20SS-05%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.90:19999?#DE%20SS-06%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.27:19999?#DE%20SS-07%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999?#DE%20SS-08%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.54:19999?#DE%20SS-09%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.72:19999?#DE%20SS-10%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.99:19999?#DE%20SS-11%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.81:19999?#DE%20SS-12%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.18:19999?#DE%20SS-13%20%7C%20free-nodes
+vless://0a3432cd-74b8-413a-896d-f51492b030bc@104.160.44.254:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=portal.citygrainla.com&fp=firefox&pbk=BlSccfT5tvDIOS7v9VaPd0ulUNhUdvlMjGiNzDNDUHE&sid=051f20c2344a2dfd&type=tcp&headerType=none&host=portal.citygrainla.com&path=%2F#US%20VLESS-14%20%7C%20free-nodes
+vless://2af77824-f83d-4f50-9dd0-560bb6e7cd45@107.172.214.195:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=academy.nvidia.com&fp=firefox&pbk=jK8yu9AMtNQ4J_uKE1inAzJr6V5J4GNK3sAN6nZBbUo&type=tcp&headerType=none&host=academy.nvidia.com&path=%2F#US%20VLESS-15%20%7C%20free-nodes
+vless://e9a8144e-5237-488a-afb1-9ca3d8d54c80@152.175.6.229:31884?encryption=none&security=tls&sni=hk010.zestapp778.com&fp=chrome&type=tcp&headerType=none#HK%20VLESS-16%20%7C%20free-nodes
+vless://50a87e21-f0e2-4b53-a787-91adfe748f63@swedenafteraventura.space:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=swedenafteraventura.space&fp=chrome&pbk=TyuIIquHoesD9YwMQJHda0YZ3Hy9Dh123dQ00iGK0QY&type=tcp&headerType=none#US%20VLESS-17%20%7C%20free-nodes
+vless://0dedd47d-47b9-4ed1-9c9f-cbeecad57a68@43.163.112.174:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=mXQudYHNu0pebcdk1_qn-UgcmwhjaV7y9UrYu3HX7Rg&sid=0123456789abcdef&type=tcp&headerType=none#SG%20VLESS-18%20%7C%20free-nodes
+```
 ### 永久订阅地址 
 
 - https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub
@@ -36,7 +71,7 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 
   ![](https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub.png)
 
-## 高速机场推荐:【 HI快VPN】
+## 高速机场推荐:【飞鸟云机场】
 
 免费套餐
 
@@ -48,7 +83,7 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 - 解锁流媒体及ChatGPT等AI
 - 免费观看netflix、disney+、primevideo、hbomax 
 
-网站注册地址：【 [HI快VPN（点击注册）](https://getsapp.net/h2nWKd)】  
+网站注册地址：【 [飞鸟云机场（点击注册）](https://www.112112789.xyz/?code=njl7CiSO)】  
 
 注：跳转链接可能会 **被墙** ，如多次打开失败，请先使用下面不稳定免费订阅后，再尝试点击链接
 
@@ -149,6 +184,5 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 | **Clash**                     | OpenWrt  | [![img](https://github.com/free-nodes/fanqiang/raw/main/assets/luci-app-clash.svg)](https://github.com/free-nodes/fanqiang/blob/main/assets/luci-app-clash.svg) | [GitHub](https://github.com/frainzy1477/luci-app-clash)      | 配置教程                                                     | [![img](https://github.com/free-nodes/fanqiang/raw/main/assets/luci-app-clash-1779243844528-203.svg)](https://github.com/free-nodes/fanqiang/blob/main/assets/luci-app-clash-1779243844528-203.svg) |
 | **FancySS_arm**               | Merlin   | [![img](https://github.com/free-nodes/fanqiang/raw/main/assets/fancyss.svg)](https://github.com/free-nodes/fanqiang/blob/main/assets/fancyss.svg) | [GitHub](https://github.com/hq450/fancyss)                   | 配置教程                                                     | [![img](https://github.com/free-nodes/fanqiang/raw/main/assets/fancyss-1779243844528-204.svg)](https://github.com/free-nodes/fanqiang/blob/main/assets/fancyss-1779243844528-204.svg) |
 | **Merlin Clash**              | Merlin   | [![img](https://github.com/free-nodes/fanqiang/raw/main/assets/official-404-C0C0C0.svg)](https://github.com/free-nodes/fanqiang/blob/main/assets/official-404-C0C0C0.svg) | [官方文档](https://mcreadme.gitbook.io/mc)                   | 配置教程                                                     | [![img](https://github.com/free-nodes/fanqiang/raw/main/assets/official-404-C0C0C0.svg)](https://github.com/free-nodes/fanqiang/blob/main/assets/official-404-C0C0C0.svg) |
-
 
 
