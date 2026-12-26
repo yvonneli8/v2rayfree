@@ -27,21 +27,9 @@ PS:如果不能正常更新，请在外网状态下更新-(安卓版Clash请使�
 
 🟢免费订阅收集于网络，长期更新，新手请看教程
 
-## TG代理分享（长期可用）
+### 免费节点列表：(这里最多只显示20个节点，其他免费节点请扫描永久订阅地址)
 
 **失效请加频道：** https://t.me/x8v2ray
-
-使用方法：复制到电报，点发送，再点开
-
-+ tg://proxy?server=34.87.5.76&port=12345&secret=ee2b7d343c0e8e05b4f742b1aa5d8318047777772e6d6963726f736f66742e636f6d
-+ tg://proxy?server=34.87.5.76&port=12346&secret=ee2b7d343c0e8e05b4f742b1aa5d8318047777772e6d6963726f736f66742e636f6d
-+ tg://proxy?server=34.87.5.76&port=12347&secret=ee2b7d343c0e8e05b4f742b1aa5d8318047777772e6d6963726f736f66742e636f6d
-+ tg://proxy?server=82.27.116.188&port=20007&secret=ee4378e4366ab0f75e67eac75905edef587777772e6d6963726f736f66742e636f6d
-+ tg://proxy?server=82.27.116.189&port=20008&secret=eef46454375b529b922dbf13fea69aec0b7777772e6d6963726f736f66742e636f6d
-
-====================================================
-
-### 免费节点列表：(这里最多只显示20个节点，其他免费节点请扫描永久订阅地址)
 
 ```
 vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@c3c488t.de27.hopnode.icu:443?type=tcp&security=reality&sni=c3c488t.de27.hopnode.icu&pbk=Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg&sid=755b0495328ac861&fp=chrome&allowInsecure=1#DE%20VLESS-01%20%7C%20free-nodes
