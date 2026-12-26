@@ -7,7 +7,7 @@
 
 软件破解频道： https://t.me/x8v2ray 
 
-免费VPN： 《魔戒机场》：[https://mojie.nl/#/login](https://www.mojie.nl/#/register?code=rzp5JIZm) （小编推荐）
+《免费VPN魔戒机场》：[https://mojie.nl/#/login](https://www.mojie.nl/#/register?code=rzp5JIZm) （小编推荐）
 
 ====================================================
 
