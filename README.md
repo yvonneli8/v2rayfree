@@ -71,7 +71,7 @@ vless://0dedd47d-47b9-4ed1-9c9f-cbeecad57a68@43.163.112.174:443?encryption=none&
 
   ![](https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub.png)
 
-## 高速机场推荐:【飞鸟云机场】
+## 高速机场推荐1:【飞鸟云机场】
 
 免费套餐
 
@@ -87,19 +87,19 @@ vless://0dedd47d-47b9-4ed1-9c9f-cbeecad57a68@43.163.112.174:443?encryption=none&
 
 注：跳转链接可能会 **被墙** ，如多次打开失败，请先使用下面不稳定免费订阅后，再尝试点击链接
 
-## 高速机场推荐2：【喵子科学站】
+## 高速机场推荐2：【魔戒VPN机场】
 
-轻量型 15元/月
+1元机场：
 
-- 流量：150 GB
+- 流量：130 GB
 - 速度限制：∞ Gbps
-- 同时在线设备：不限制 台
-- 流量按月重置
-- 支持多平台使用
+- 同时在线设备：多端不限设备数
+- **不限时流量包，不按月清零，用完为止（无包月浪费焦虑）**
+- **全线路1倍率，无套路**
 - 解锁流媒体及ChatGPT等AI
 - 免账号观看disney+
 
-网站地址：【[喵子科学站（点击注册）](https://www.mzkxz-invite.us/auth/register?code=B4w3)】 九五折优惠码：welcome95
+网站地址：【[魔戒VPN机场（点击注册）](https://www.mojie.nl/#/register?code=azVzDbyu)】 
 
 注：跳转链接可能会 **被墙** ，如多次打开失败，请先使用下面不稳定免费订阅后，再尝试点击链接
 
